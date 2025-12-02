@@ -1,0 +1,4 @@
+# Netlify 重定向规则
+# 确保 React Router 的路由正常工作
+/*    /index.html   200
+
